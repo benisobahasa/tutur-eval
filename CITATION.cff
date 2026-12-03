@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Tutur: native-authored evaluation of chain-of-thought monitoring in code-mixed and register-rich languages"
+type: software
+version: 0.1.0
+license: MIT
+authors:
+  - family-names: "Rohmayani"
+    given-names: "Indah"
+    # orcid: "https://orcid.org/0009-0007-3026-5754"   # confirm before publishing
+repository-code: "https://github.com/benisobahasa/tutur-eval"
+keywords:
+  - AI safety
+  - chain-of-thought monitoring
+  - multilingual evaluation
+  - Javanese
+  - Indonesian

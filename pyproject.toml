@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tutur-eval"
+version = "0.1.0"
+description = "Native-authored evaluation of chain-of-thought monitoring in code-mixed and register-rich languages (Javanese, Indonesian, English)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Tutur contributors" }]
+keywords = ["ai-safety", "chain-of-thought", "monitoring", "multilingual", "evaluation", "javanese", "indonesian"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.scripts]
+tutur = "tutur.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
